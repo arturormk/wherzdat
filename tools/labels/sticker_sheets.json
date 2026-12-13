@@ -1,0 +1,102 @@
+{
+  "_comment": [
+    "Sticker sheet layouts for print_labels.py. All lengths in mm.",
+    "label: [width, height]; grid: [columns, rows]; pitch: [x, y] = distance between",
+    "the left (top) edges of neighbouring stickers; margin_left/margin_top: page edge",
+    "to the first sticker. corner_radius is only used to draw --outlines.",
+    "verified: true when the layout comes from a published template specification",
+    "(see source); false when it is assumed (print_labels.py then warns).",
+    "Even published values can differ by a few tenths of a mm from your sheets:",
+    "check a new layout with a test print (--outlines on plain paper, held against",
+    "a sheet) and correct the printer with --offset if needed.",
+    "To add a sheet from a Word template (e.g. APLI's, at apli.com 'plantillas'):",
+    "Word > Mailings > Labels > Options > Details shows top margin, side margin,",
+    "vertical/horizontal pitch, label size, number across/down."
+  ],
+  "sheets": [
+    {
+      "names": ["Avery L7651", "Avery J8651", "Avery L7551", "Avery J8551"],
+      "page": "A4", "label": [38.1, 21.17], "grid": [5, 13],
+      "margin_left": 4.67, "margin_top": 10.9, "pitch": [40.64, 21.17],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l7651 (labelstudio.io agrees within 0.2 mm)"
+    },
+    {
+      "names": ["Avery L4732", "Avery L4732REV", "Avery L7632"],
+      "page": "A4", "label": [35.56, 16.93], "grid": [5, 16],
+      "margin_left": 11.02, "margin_top": 13.06, "pitch": [38.1, 16.93],
+      "corner_radius": 2.0, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l4732rev"
+    },
+    {
+      "names": ["APLI 10199", "APLI 8660"],
+      "page": "A4", "label": [35.6, 16.9], "grid": [5, 16],
+      "margin_left": 11.02, "margin_top": 13.06, "pitch": [38.1, 16.93],
+      "corner_radius": 1.5, "verified": false,
+      "source": "Same 35.6 x 16.9 mm, 80-per-sheet format as Avery L4732; layout ASSUMED identical (APLI publishes no margins, only Word templates)"
+    },
+    {
+      "names": ["Avery L7656", "Avery J8656", "Avery L7556"],
+      "page": "A4", "label": [46.0, 11.1], "grid": [4, 21],
+      "margin_left": 6.0, "margin_top": 15.95, "pitch": [50.67, 12.7],
+      "corner_radius": 1.5, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l7656"
+    },
+    {
+      "names": ["Avery L7636", "Avery L4736REV", "Avery L4736"],
+      "page": "A4", "label": [45.72, 21.17], "grid": [4, 12],
+      "margin_left": 9.75, "margin_top": 21.48, "pitch": [48.26, 21.17],
+      "corner_radius": 2.0, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l7636"
+    },
+    {
+      "names": ["Avery L7654", "Avery J8654"],
+      "page": "A4", "label": [45.72, 25.4], "grid": [4, 10],
+      "margin_left": 9.75, "margin_top": 21.43, "pitch": [48.26, 25.4],
+      "corner_radius": 2.0, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l7654"
+    },
+    {
+      "names": ["Avery L7159", "Avery J8159"],
+      "page": "A4", "label": [63.5, 33.9], "grid": [3, 8],
+      "margin_left": 6.5, "margin_top": 12.9, "pitch": [66.0, 33.9],
+      "corner_radius": 3.0, "verified": false,
+      "source": "https://labelstudio.io/templates/avery-l7159, but its 6.5 mm side margin leaves 8.0 mm on the right, so one of its values is probably off by ~0.75 mm"
+    },
+    {
+      "names": ["Avery L7160", "Avery J8160", "Avery L7560"],
+      "page": "A4", "label": [63.5, 38.1], "grid": [3, 7],
+      "margin_left": 7.2, "margin_top": 15.15, "pitch": [66.04, 38.1],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://www.encodelabel.com/paper/avery-l7160 (labelstudio.io agrees within 0.1 mm)"
+    },
+    {
+      "names": ["Avery L7162", "Avery J8162", "Avery L7562"],
+      "page": "A4", "label": [99.1, 33.9], "grid": [2, 8],
+      "margin_left": 4.7, "margin_top": 12.9, "pitch": [101.6, 33.9],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://labelstudio.io/templates/avery-l7162 (values rounded to 0.1 mm)"
+    },
+    {
+      "names": ["Avery L7163", "Avery J8163", "Avery L7563"],
+      "page": "A4", "label": [99.1, 38.1], "grid": [2, 7],
+      "margin_left": 4.7, "margin_top": 15.2, "pitch": [101.6, 38.1],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://labelstudio.io/templates/avery-l7163 (values rounded to 0.1 mm)"
+    },
+    {
+      "names": ["Avery L7173", "Avery J8173"],
+      "page": "A4", "label": [99.1, 57.0], "grid": [2, 5],
+      "margin_left": 4.7, "margin_top": 6.0, "pitch": [101.6, 57.0],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://labelstudio.io/templates/avery-l7173 (values rounded to 0.1 mm)"
+    },
+    {
+      "names": ["Avery L7165", "Avery J8165", "Avery L7565"],
+      "page": "A4", "label": [99.1, 67.7], "grid": [2, 4],
+      "margin_left": 4.7, "margin_top": 13.1, "pitch": [101.6, 67.7],
+      "corner_radius": 3.0, "verified": true,
+      "source": "https://labelstudio.io/templates/avery-l7165 (values rounded to 0.1 mm)"
+    }
+  ]
+}
